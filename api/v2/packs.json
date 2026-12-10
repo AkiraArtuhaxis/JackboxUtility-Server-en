@@ -6472,7 +6472,7 @@
                 "linux": "Launcher.sh"
             },
             "loader": {
-                "path": "loaders/fixl/default.zip",
+                "path": "loaders/fixl_ms/default.zip",
                 "version": "1.0.0"
             },
             "configuration": {
@@ -6530,8 +6530,8 @@
                         ]
                     },
                 "loader":{
-                    "path":"loaders/fixl/fakinitxl.zip",
-                    "version":"1.0.2"
+                    "path":"loaders/fixl_ms/fakinitxl.zip",
+                    "version":"1.0.3"
                 },
                 "launch_with_loaders":{
                     "steam":true,

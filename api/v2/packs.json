@@ -8054,9 +8054,8 @@
                         "max":30
                     },
                     "family_friendly":"FAMILY_FRIENDLY",
-                    "audience":true,
-                    "stream_friendly":"NOT_PLAYABLE",
-                    "stream_friendly_description":"The game doesn't feature audience settings",
+                    "audience":false,
+                    "stream_friendly":"PLAYABLE",
                     "moderation":"NO_MODERATION",
                     "subtitles":false,
                     "type":"VERSUS",
